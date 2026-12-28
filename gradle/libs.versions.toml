@@ -3,7 +3,7 @@ paper-api = "26.3.build.218-stable"
 lombok = "1.18.48"
 cloud-paper = "2.0.1"
 shadow = "9.6.1"
-run-paper = "3.1.0"
+run-paper = "3.2.0"
 
 [libraries]
 paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper-api" }
